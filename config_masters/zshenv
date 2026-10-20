@@ -29,7 +29,9 @@ export LANG=en_US.UTF-8
 export LC_ALL="en_US.UTF-8"
 export EDITOR='vim'
 # export PATH="/anaconda3/bin:$PATH"
-export LESS=-FXJAIMqj.5
+
+# For some as-yet unknown reason, setting LESS at all causes problems with color rendering on at least debian 13.7. Commenting it out until I remember why it's set in the first place.
+# export LESS=-FXJAIMqj.5
 
 if $DEBUG; then
     echo "zshenv> PATH: ${PATH}" >> ~/tmp/loginpaths.txt
