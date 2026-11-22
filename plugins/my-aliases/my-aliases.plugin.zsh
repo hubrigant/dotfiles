@@ -18,9 +18,9 @@ alias jl='jupyter-lab'
 alias less='less -R'
 if [[ ${OSTYPE} =~ ".*arwin.*" ]]
 then
-	alias ls='ls -FG'
+	alias ls='ls -F'
 else
-	alias ls='ls -FG --color'
+	alias ls='ls -F --color'
 fi
 alias l='ls'
 alias ll='ls -l'
@@ -119,3 +119,7 @@ alias sem='sudo emerge --ask'
 function esch() {
 	emerge --search $1 |egrep -e '^\*'
 }
+
+# ansible
+alias ansup='ansible-playbook -i /homelab/ansible/inventory/hosts.yml /homelab/ansible/playbooks/bootstrap.yml --ask-become-pass'
+alias anslup='ansible-playbook -i /homelab/ansible/inventory/hosts.yml --limit localhost /homelab/ansible/playbooks/bootstrap.yml --ask-become-pass'
