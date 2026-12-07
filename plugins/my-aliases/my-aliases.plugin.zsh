@@ -123,3 +123,7 @@ function esch() {
 # ansible
 alias ansup='ansible-playbook -i /homelab/ansible/inventory/hosts.yml /homelab/ansible/playbooks/bootstrap.yml --ask-become-pass'
 alias anslup='ansible-playbook -i /homelab/ansible/inventory/hosts.yml --limit localhost /homelab/ansible/playbooks/bootstrap.yml --ask-become-pass'
+
+# docker
+alias dps='docker ps --format "table {{.Names}}\t{{.CreatedAt}}\t{{.State}}\t{{.Status}}"'
+alias wdps="watch 'docker ps --format \"table {{.Names}}\t{{.CreatedAt}}\t{{.State}}\t{{.Status}}\"'"
